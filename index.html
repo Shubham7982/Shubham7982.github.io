@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Shubham Upadhyay — Business Analyst, New Delhi</title>
+<meta name="description" content="Portfolio of Shubham Upadhyay, Business Analyst in New Delhi with 6+ years across aviation, healthcare transformation, digital health and emergency services." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f7f8f7;
+    --surface:#ffffff;
+    --surface-2:#eef1ee;
+    --ink:#14231e;
+    --ink-2:#3d4d47;
+    --muted:#6b7a74;
+    --line:#d9dfda;
+    --navy:#12312b;
+    --navy-2:#1a4a3e;
+    --accent:#c17a1a;
+    --accent-ink:#8a560e;
+    --accent-soft:#fdf3e0;
+    --green:#1f6b4a;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(18,49,43,.08);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0e1513;
+      --surface:#16211d;
+      --surface-2:#1c2a25;
+      --ink:#eef3f0;
+      --ink-2:#c3d0ca;
+      --muted:#93a69d;
+      --line:#2a3a34;
+      --navy:#e8f0ec;
+      --navy-2:#cfe3da;
+      --accent:#e8a33d;
+      --accent-ink:#f0b95a;
+      --accent-soft:#2a2113;
+      --green:#5ec492;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  button,[role="button"]{min-height:44px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  /* Nav */
+  header{position:sticky;top:0;z-index:20;background:color-mix(in srgb, var(--bg) 88%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;letter-spacing:-.02em}
+  .brand-mark{width:40px;height:40px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:"IBM Plex Serif",serif;font-weight:700;font-size:15px;flex:none}
+  @media (prefers-color-scheme: dark){.brand-mark{background:#e8f0ec;color:#12312b}}
+  .brand small{display:block;font-weight:500;color:var(--muted);font-size:12px;letter-spacing:.02em;line-height:1.2}
+  .navlinks{display:none;gap:4px}
+  .navlinks a{text-decoration:none;font-size:14px;font-weight:500;color:var(--ink-2);padding:10px 12px;border-radius:999px}
+  .navlinks a:hover{background:var(--surface-2);color:var(--ink)}
+  .nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:14px;padding:10px 16px;border-radius:999px;min-height:44px}
+  @media(min-width:760px){.navlinks{display:flex}}
+  /* Hero */
+  .hero{padding:52px 0 36px}
+  .hero-grid{display:grid;gap:28px}
+  @media(min-width:900px){.hero-grid{grid-template-columns:1.35fr .85fr;gap:40px;align-items:start}}
+  .location{display:inline-flex;align-items:center;gap:8px;font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink);background:var(--accent-soft);border:1px solid color-mix(in srgb, var(--accent) 25%, transparent);padding:7px 11px;border-radius:999px}
+  .location::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green);flex:none}
+  h1{font-family:"IBM Plex Serif",serif;font-size:clamp(2.4rem,6vw,4.1rem);line-height:.98;letter-spacing:-.03em;margin:18px 0 14px;font-weight:700}
+  h1 em{font-style:normal;color:var(--accent-ink)}
+  .lede{font-size:clamp(1.05rem,2vw,1.22rem);color:var(--ink-2);max-width:62ch;margin:0}
+  .lede strong{color:var(--ink)}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;padding:12px 20px;border-radius:999px;min-height:48px;border:1px solid transparent;cursor:pointer;font-family:inherit}
+  .btn-primary{background:var(--navy);color:#fff}
+  @media (prefers-color-scheme: dark){.btn-primary{background:#eef3f0;color:#0e1513}}
+  .btn-secondary{background:var(--surface);color:var(--ink);border-color:var(--line)}
+  .btn:active{transform:translateY(1px)}
+  .hero-note{margin-top:14px;font-size:13.5px;color:var(--muted)}
+  /* Fact card */
+  .factcard{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+  .factcard h2{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 16px;font-family:"IBM Plex Mono",monospace;font-weight:500}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .stat b{display:block;font-family:"IBM Plex Serif",serif;font-size:28px;line-height:1;letter-spacing:-.02em}
+  .stat span{font-size:13px;color:var(--muted);line-height:1.4;display:block;margin-top:5px}
+  .fact-list{list-style:none;margin:18px 0 0;padding:16px 0 0;border-top:1px solid var(--line);display:grid;gap:10px}
+  .fact-list li{display:flex;gap:10px;font-size:14px;color:var(--ink-2)}
+  .fact-list li::before{content:"—";color:var(--accent);flex:none}
+  /* Sections */
+  section{padding:42px 0}
+  .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:22px;flex-wrap:wrap}
+  .section-head h2{font-family:"IBM Plex Serif",serif;font-size:clamp(1.7rem,3.5vw,2.3rem);letter-spacing:-.02em;line-height:1.05;margin:0}
+  .section-head p{margin:0;color:var(--muted);max-width:52ch;font-size:15px}
+  .rule{height:1px;background:var(--line);border:0;margin:0}
+  /* About */
+  .about-grid{display:grid;gap:20px}
+  @media(min-width:860px){.about-grid{grid-template-columns:1.2fr .8fr}}
+  .prose p{margin:0 0 14px;color:var(--ink-2);font-size:16px}
+  .prose p strong{color:var(--ink)}
+  .focus{background:var(--navy);color:#eaf2ee;border-radius:18px;padding:24px}
+  @media (prefers-color-scheme: dark){.focus{background:#1c2a25;color:var(--ink)}}
+  .focus h3{margin:0 0 14px;font-size:15px}
+  .focus ul{margin:0;padding:0;list-style:none;display:grid;gap:11px}
+  .focus li{display:flex;gap:10px;font-size:14.5px;line-height:1.5;color:#d6e2dc}
+  @media (prefers-color-scheme: dark){.focus li{color:var(--ink-2)}}
+  .focus li b{color:#fff;font-weight:600}
+  @media (prefers-color-scheme: dark){.focus li b{color:var(--ink)}}
+  .focus li::before{content:"✓";color:var(--accent);flex:none;font-weight:700}
+  /* Timeline */
+  .timeline{display:grid;gap:0}
+  .job{display:grid;gap:6px;padding:24px 0;border-top:1px solid var(--line)}
+  .job:first-child{border-top:0;padding-top:4px}
+  @media(min-width:860px){.job{grid-template-columns:210px 1fr;gap:28px}}
+  .job-meta{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--muted);line-height:1.6}
+  .job-meta strong{display:block;font-family:"IBM Plex Sans",sans-serif;color:var(--accent-ink);font-size:12px;letter-spacing:.07em;text-transform:uppercase}
+  .job h3{margin:0;font-size:19px;letter-spacing:-.01em;line-height:1.25}
+  .job h3 span{color:var(--muted);font-weight:500}
+  .job p{margin:6px 0 0;color:var(--ink-2);font-size:15px;max-width:68ch}
+  .job ul{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:7px}
+  .job li{padding-left:18px;position:relative;color:var(--ink-2);font-size:14.5px;line-height:1.55}
+  .job li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+  .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+  .tag{font-size:12.5px;font-weight:500;background:var(--surface-2);border:1px solid var(--line);padding:5px 10px;border-radius:999px;color:var(--ink-2)}
+  /* Highlights */
+  .highlights{display:grid;gap:14px}
+  @media(min-width:760px){.highlights{grid-template-columns:1fr 1fr}}
+  .hl{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px}
+  .hl .k{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--accent-ink)}
+  .hl h3{margin:8px 0 6px;font-size:17px;line-height:1.3}
+  .hl p{margin:0;color:var(--ink-2);font-size:14.5px}
+  /* Skills */
+  .skills{display:grid;gap:14px}
+  @media(min-width:760px){.skills{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:1020px){.skills{grid-template-columns:repeat(4,1fr)}}
+  .skill-group{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px}
+  .skill-group h3{margin:0 0 12px;font-size:15px}
+  .skill-group ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+  .skill-group li{font-size:14px;color:var(--ink-2);display:flex;gap:8px}
+  .skill-group li::before{content:"·";color:var(--accent);font-weight:700}
+  /* Two col lists */
+  .cols{display:grid;gap:14px}
+  @media(min-width:860px){.cols{grid-template-columns:1fr 1fr}}
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .panel h3{margin:0 0 16px;font-family:"IBM Plex Serif",serif;font-size:19px}
+  .item{padding:13px 0;border-top:1px solid var(--line)}
+  .item:first-of-type{border-top:0;padding-top:0}
+  .item b{display:block;font-size:15px}
+  .item span{font-size:13.5px;color:var(--muted)}
+  .item p{margin:4px 0 0;font-size:14px;color:var(--ink-2)}
+  /* Publish */
+  .publish{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow)}
+  .steps{display:grid;gap:16px;margin-top:18px}
+  @media(min-width:860px){.steps{grid-template-columns:repeat(3,1fr)}}
+  .step{border-top:3px solid var(--accent);padding-top:14px}
+  .step b{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--accent-ink);letter-spacing:.06em}
+  .step h3{margin:6px 0 6px;font-size:16px}
+  .step p,.step li{font-size:14px;color:var(--ink-2)}
+  .step p{margin:0}
+  .step ul{margin:8px 0 0;padding-left:18px}
+  .publish-note{margin-top:18px;background:var(--accent-soft);border-radius:12px;padding:14px 16px;font-size:14px;color:var(--ink-2)}
+  .publish-note strong{color:var(--ink)}
+  code{font-family:"IBM Plex Mono",monospace;font-size:.92em;background:var(--surface-2);padding:1px 6px;border-radius:6px}
+  /* Contact */
+  .contact{background:var(--navy);color:#eaf2ee;border-radius:20px;padding:30px 24px;display:grid;gap:20px}
+  @media (prefers-color-scheme: dark){.contact{background:#1c2a25}}
+  @media(min-width:860px){.contact{grid-template-columns:1.2fr .8fr;align-items:center;padding:36px}}
+  .contact h2{font-family:"IBM Plex Serif",serif;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.05;margin:0 0 10px;letter-spacing:-.02em;color:#fff}
+  @media (prefers-color-scheme: dark){.contact h2{color:var(--ink)}}
+  .contact p{margin:0;color:#c9d8d1;max-width:52ch}
+  @media (prefers-color-scheme: dark){.contact p{color:var(--ink-2)}}
+  .contact-actions{display:grid;gap:10px}
+  .contact-actions a{display:flex;align-items:center;justify-content:space-between;gap:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#fff;text-decoration:none;padding:14px 16px;border-radius:12px;font-weight:600;font-size:15px;min-height:52px;word-break:break-all}
+  @media (prefers-color-scheme: dark){.contact-actions a{color:var(--ink);background:var(--surface);border-color:var(--line)}}
+  .copy-row{display:flex;gap:10px;flex-wrap:wrap}
+  .copy-btn{background:#fff;color:#12312b;border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;font-family:inherit;font-size:14px;min-height:44px}
+  footer{padding:28px 0 40px;color:var(--muted);font-size:13.5px}
+  .footer-row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px}
+  .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:.25s;z-index:50;box-shadow:var(--shadow)}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.toast{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Shubham Upadhyay home">
+      <span class="brand-mark">SU</span>
+      <span>Shubham Upadhyay<small>Business Analyst · New Delhi</small></span>
+    </a>
+    <nav class="navlinks" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#publish">Use this site</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Contact</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <span class="location">New Delhi, India</span>
+        <h1>Business analyst who turns messy operations into <em>clear, auditable work.</em></h1>
+        <p class="lede">I’m <strong>Shubham Upadhyay</strong> — 6+ years across aviation, healthcare transformation, digital health and emergency services. My work sits where requirements, risk and reporting meet: BRDs and FRDs, UAT, control gaps, and the dashboards and trackers teams actually run on.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:connect.shubhamupadhyay@gmail.com">Email me</a>
+          <a class="btn btn-secondary" href="#experience">View experience ↓</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/shubhamupadhyayl" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+        <p class="hero-note">Currently Associate Analyst, Business Analytics at VSR Ventures. This page is my personal website — use the email above for work enquiries.</p>
+      </div>
+      <aside class="factcard" aria-label="At a glance">
+        <h2>At a glance</h2>
+        <div class="stats">
+          <div class="stat"><b>6+</b><span>years in analyst &amp; transformation roles</span></div>
+          <div class="stat"><b>4</b><span>organisations — aviation, health &amp; public sector</span></div>
+          <div class="stat"><b>8</b><span>surgical camp sites supported under NHM</span></div>
+          <div class="stat"><b>Pan-India</b><span>ABHA / ABDM digital health work in Himachal Pradesh</span></div>
+        </div>
+        <ul class="fact-list">
+          <li>Requirements, UAT and as-is / to-be analysis</li>
+          <li>Risk &amp; controls — gap analysis, compliance, audit-readiness</li>
+          <li>Reporting with Excel, Power BI and Power Automate</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <div class="wrap"><hr class="rule"></div>
+
+  <!-- ABOUT -->
+  <section id="about" class="wrap">
+    <div class="section-head">
+      <h2>About</h2>
+      <p>Functional business analysis — not data engineering. I work with stakeholders, processes and controls.</p>
+    </div>
+    <div class="about-grid">
+      <div class="prose">
+        <p>I started in emergency medical services, coordinating teleconsultations at <strong>GVK EMRI</strong>, then moved into digital transformation with <strong>NHM Himachal Pradesh</strong> — working as an HIS user across multi-speciality surgical camps, on patient registration and camp reporting, referrals, lab integrations, and the shift from bookkeeping to digital data under ABHA and ABDM.</p>
+        <p>At <strong>Shumedi Enterprise</strong> I worked on healthcare transformation alongside the operational side of the business — invoicing, P&amp;L and margin tracking, ERP management, AVP-level reporting, and Jira defect and risk backlogs taken to closure. At <strong>VSR Ventures</strong> I now work in business analytics, coordinating across departments and keeping reporting and controls moving.</p>
+        <p>The thread through all of it is the same: understand how work really happens, document it honestly, test it properly, and close the gaps before an auditor or a deadline finds them.</p>
+      </div>
+      <div class="focus">
+        <h3>What I’m strongest at</h3>
+        <ul>
+          <li><span><b>Requirements that hold up</b> — BRD / FRD, user stories and UAT that reflect the real process.</span></li>
+          <li><span><b>Risk &amp; controls</b> — control gap analysis, compliance monitoring and audit-ready documentation.</span></li>
+          <li><span><b>Stakeholder work</b> — aligning clinical, operational and leadership teams on one version of the truth.</span></li>
+          <li><span><b>Reporting people use</b> — Excel, Power BI and automated trackers for leadership decisions.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="wrap">
+    <div class="section-head">
+      <h2>Experience</h2>
+      <p>Full history, most recent first. Titles and dates as on record.</p>
+    </div>
+    <div class="timeline">
+      <article class="job">
+        <div class="job-meta"><strong>Current</strong>Dec 2024 — Present<br>New Delhi · Aviation</div>
+        <div>
+          <h3>Associate Analyst <span>— VSR Ventures</span></h3>
+          <p>Business analytics role coordinating across departments, including finance and other functions when cover is needed, with reporting and analysis for day-to-day decisions.</p>
+          <ul>
+            <li>Cross-department coordination as a central point for analytics and reporting requests.</li>
+            <li>Business reporting and analysis to support operational and finance work.</li>
+          </ul>
+          <div class="tags"><span class="tag">Business Analytics</span><span class="tag">Reporting</span><span class="tag">Stakeholder Management</span></div>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="job-meta">Jan 2023 — Oct 2024<br>Healthcare</div>
+        <div>
+          <h3>Analyst <span>— Shumedi Enterprise</span></h3>
+          <p>Healthcare transformation analyst working across delivery, finance operations and reporting.</p>
+          <ul>
+            <li>Invoice, P&amp;L / margin and ERP management, with AVP-level reporting.</li>
+            <li>Jira issue and defect tracking, with risk backlogs followed through to closure.</li>
+            <li>Cross-functional camp-site projects; hired local staff for the IEC team and analysed IEC success factors.</li>
+            <li>Agile / Scrum ways of working applied to NHM camp delivery.</li>
+          </ul>
+          <div class="tags"><span class="tag">Healthcare Transformation</span><span class="tag">P&amp;L &amp; ERP</span><span class="tag">Jira</span><span class="tag">Risk Backlogs</span></div>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="job-meta">2022<br>Himachal Pradesh · Public Health</div>
+        <div>
+          <h3>Digital Transformation Analyst <span>— NHM Himachal Pradesh</span></h3>
+          <p>Digital health transformation under the National Health Mission, including ABHA and ABDM programmes.</p>
+          <ul>
+            <li>HIS user in multi-speciality surgical camps across 8 sites — patient registration, camp reporting, MoHFW HMIS portal (Mohfa) and E Clinic.</li>
+            <li>Lab testing with third-party integration and referrals between camp sites and facilities.</li>
+            <li>UAT and as-is / to-be analysis for new workflows.</li>
+            <li>ABHA transformation — data management and interoperability across NHM institutions, moving the platform from bookkeeping to digital data.</li>
+            <li>Central medicine database of available medication under ABDM in Himachal civil hospitals.</li>
+          </ul>
+          <div class="tags"><span class="tag">ABHA / ABDM</span><span class="tag">HMIS</span><span class="tag">UAT</span><span class="tag">As-Is / To-Be</span></div>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="job-meta">2020 — 2022<br>Emergency Services</div>
+        <div>
+          <h3>Emergency Medical Executive <span>— GVK EMRI</span></h3>
+          <p>Frontline emergency services role coordinating teleconsultations — the operational grounding for everything that followed in healthcare.</p>
+          <ul>
+            <li>Teleconsultation coordination in a live emergency-services environment.</li>
+          </ul>
+          <div class="tags"><span class="tag">Emergency Services</span><span class="tag">Teleconsultation</span><span class="tag">Operations</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHTS -->
+  <section class="wrap" aria-label="Selected work">
+    <div class="section-head">
+      <h2>Selected work</h2>
+      <p>Four pieces of work that show the range — systems, sites, data and delivery.</p>
+    </div>
+    <div class="highlights">
+      <div class="hl"><span class="k">Digital Health · NHM</span><h3>ABHA transformation across institutions</h3><p>Data management and interoperability work that helped move NHM institutions in Himachal Pradesh from bookkeeping to digital data under the ABHA programme.</p></div>
+      <div class="hl"><span class="k">Public Health · ABDM</span><h3>Central medicine database</h3><p>A central database of available medication under ABDM for civil hospitals in Himachal — so availability could be checked instead of guessed.</p></div>
+      <div class="hl"><span class="k">Field Delivery · 8 Sites</span><h3>Multi-speciality surgical camps</h3><p>HIS work across 8 camp sites: registration, reporting, lab integrations and referrals between camp sites and facilities, without losing the patient in between.</p></div>
+      <div class="hl"><span class="k">Operations · Shumedi</span><h3>P&amp;L, ERP and risk backlogs</h3><p>Invoice, P&amp;L / margin and ERP management with AVP-level reporting, plus Jira defect and risk backlogs tracked to closure.</p></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="wrap">
+    <div class="section-head">
+      <h2>Skills &amp; tools</h2>
+      <p>Grouped the way the work actually divides — requirements, controls, reporting, and the tools behind them.</p>
+    </div>
+    <div class="skills">
+      <div class="skill-group"><h3>Requirements &amp; Delivery</h3><ul><li>BRD / FRD documentation</li><li>User stories</li><li>UAT planning &amp; execution</li><li>As-is / to-be analysis</li><li>Agile / Scrum</li></ul></div>
+      <div class="skill-group"><h3>Risk &amp; Controls</h3><ul><li>Control gap analysis</li><li>Compliance monitoring</li><li>Audit-readiness</li><li>Risk backlog management</li><li>Defect tracking to closure</li></ul></div>
+      <div class="skill-group"><h3>Data &amp; Reporting</h3><ul><li>Excel — reporting &amp; analysis</li><li>Power BI dashboards</li><li>SQL — querying &amp; validation</li><li>P&amp;L / margin reporting</li><li>AVP-level reporting</li></ul></div>
+      <div class="skill-group"><h3>Tools</h3><ul><li>Jira &amp; Confluence</li><li>Power Automate</li><li>Draw.io — process maps</li><li>ERP systems</li><li>HMIS / HIS platforms</li></ul></div>
+    </div>
+  </section>
+
+  <!-- CREDENTIALS -->
+  <section id="credentials" class="wrap">
+    <div class="section-head">
+      <h2>Education &amp; certifications</h2>
+      <p>Only completed credentials are listed as completed. The master’s is shown as ongoing.</p>
+    </div>
+    <div class="cols">
+      <div class="panel">
+        <h3>Education</h3>
+        <div class="item"><b>B.Sc. (General)</b><span>Indira Gandhi National Open University (IGNOU)</span><p>Completed 2026.</p></div>
+        <div class="item"><b>M.A. Economics</b><span>Indira Gandhi National Open University (IGNOU)</span><p>Ongoing — admitted 2026, anticipated completion December 2028. Not yet completed.</p></div>
+      </div>
+      <div class="panel">
+        <h3>Certifications</h3>
+        <div class="item"><b>McKinsey Forward</b><span>McKinsey &amp; Company programme</span></div>
+        <div class="item"><b>Microsoft Business Analytics</b><span>Microsoft via Coursera</span></div>
+        <div class="item"><b>AI Automation</b><span>DeepLearning.AI via Coursera</span></div>
+        <div class="item"><b>Workflow Automation</b><span>IBM via Coursera</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PUBLISH -->
+  <section id="publish" class="wrap">
+    <div class="section-head">
+      <h2>Put this site on the web — free</h2>
+      <p>This page is a single HTML file. Any of these free routes will host it. No server or payment needed.</p>
+    </div>
+    <div class="publish">
+      <p style="margin:0;color:var(--ink-2);font-size:15px">You asked for <strong style="color:var(--ink)">free hosting and a free domain</strong>. Here is the honest version: free hosting is real and reliable. A completely free custom domain (like <code>yourname.com</code>) basically is not anymore — what is free is a subdomain on the host’s domain, which works perfectly well as a personal website link for Outlier, LinkedIn and your CV.</p>
+      <div class="steps">
+        <div class="step"><b>OPTION 1 · EASIEST</b><h3>Netlify Drop</h3><p>Fastest way live — no account setup beyond a free sign-up.</p><ul><li>Go to Netlify Drop and drag this site’s folder in</li><li>You instantly get a free address like <code>your-name.netlify.app</code></li><li>Re-drag the folder any time you update it</li></ul></div>
+        <div class="step"><b>OPTION 2 · BEST LONG-TERM</b><h3>GitHub Pages</h3><p>Free forever, and the address looks professional.</p><ul><li>Create a free GitHub account and a repo named <code>username.github.io</code></li><li>Upload this file as <code>index.html</code></li><li>Your site lives at <code>username.github.io</code> — use that as your Personal Website link</li></ul></div>
+        <div class="step"><b>OPTION 3</b><h3>Vercel</h3><p>Also free for personal sites, with a <code>.vercel.app</code> address.</p><ul><li>Sign up free on Vercel and import the folder or repo</li><li>It deploys automatically on every update</li><li>Good if you later add more pages</li></ul></div>
+      </div>
+      <div class="publish-note"><strong>About a custom domain:</strong> if you later want <code>shubhamupadhyay.in</code> or <code>.com</code>, that part is paid (registrars charge per year) and then connects free to any host above. Until then, the free <code>.github.io</code> / <code>.netlify.app</code> address is the right link to paste into Outlier’s “Personal Website” field — it is a real, working website.</div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="wrap">
+    <div class="contact">
+      <div>
+        <h2>Get in touch</h2>
+        <p>For business analyst, transformation or reporting work — or about anything on this page — email is the fastest way to reach me. I’m based in New Delhi and reply from the address on the right.</p>
+        <div class="copy-row" style="margin-top:18px">
+          <button class="copy-btn" id="copyEmail" type="button">Copy email address</button>
+          <a href="mailto:connect.shubhamupadhyay@gmail.com" style="display:inline-flex;align-items:center;color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:4px;min-height:44px;padding:8px 4px">Open in mail app →</a>
+        </div>
+      </div>
+      <div class="contact-actions">
+        <a href="mailto:connect.shubhamupadhyay@gmail.com"><span>connect.shubhamupadhyay@gmail.com</span><span aria-hidden="true">✉</span></a>
+        <a href="https://www.linkedin.com/in/shubhamupadhyayl" target="_blank" rel="noopener"><span>LinkedIn — Shubham Upadhyay</span><span aria-hidden="true">↗</span></a>
+        <a href="#experience"><span>Experience — 2020 to present</span><span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-row">
+    <span>© 2026 Shubham Upadhyay · New Delhi, India</span>
+    <span>Business Analyst — Transformation, Risk &amp; Reporting</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">Email copied</div>
+<script>
+  (function(){
+    var btn = document.getElementById('copyEmail');
+    var toast = document.getElementById('toast');
+    var email = 'connect.shubhamupadhyay@gmail.com';
+    function showToast(msg){
+      toast.textContent = msg;
+      toast.classList.add('show');
+      setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+    }
+    btn.addEventListener('click', function(){
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(function(){ showToast('Email copied — ' + email); }, function(){ showToast(email); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = email; ta.style.position='fixed'; ta.style.opacity='0';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); showToast('Email copied — ' + email); } catch(e){ showToast(email); }
+        document.body.removeChild(ta);
+      }
+    });
+  })();
+</script>
+</body>
+</html>
